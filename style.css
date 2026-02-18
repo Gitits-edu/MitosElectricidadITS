@@ -32,7 +32,8 @@ body {
   gap: 20px;
   padding: 20px;
   flex: 1;
-  height: calc(100vh - 40px); /* Subtract footer */
+  height: calc(100vh - 40px);
+  /* Subtract footer */
 }
 
 /* Sidebar */
@@ -43,7 +44,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
 }
 
 .score-card {
@@ -63,6 +64,18 @@ body {
   box-shadow: 0 0 10px var(--accent-color);
 }
 
+.sidebar-logo-container {
+  margin-top: auto;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.sidebar-logo {
+  max-width: 80%;
+  height: auto;
+  border-radius: 5px;
+}
+
 .team-name {
   font-weight: bold;
 }
@@ -75,7 +88,7 @@ body {
 .turn-indicator {
   margin-top: auto;
   padding: 10px;
-  background-color: rgba(255,255,255,0.1);
+  background-color: rgba(255, 255, 255, 0.1);
   border-radius: 5px;
   text-align: center;
 }
@@ -156,7 +169,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0,0,0,0.85);
+  background-color: rgba(0, 0, 0, 0.85);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -171,7 +184,7 @@ body {
   width: 80%;
   max-width: 600px;
   text-align: center;
-  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
   animation: popIn 0.3s ease-out;
 }
 
@@ -213,7 +226,7 @@ body {
 .feedback-section {
   margin-top: 20px;
   padding: 20px;
-  background-color: rgba(255,255,255,0.05);
+  background-color: rgba(255, 255, 255, 0.05);
   border-radius: 8px;
 }
 
@@ -239,7 +252,7 @@ body {
   height: 300px;
   margin: 40px 0;
   padding: 20px;
-  background-color: rgba(255,255,255,0.05);
+  background-color: rgba(255, 255, 255, 0.05);
   border-radius: 10px;
 }
 
@@ -255,7 +268,8 @@ body {
   background-color: var(--accent-color);
   border-radius: 5px 5px 0 0;
   transition: height 1s ease-out;
-  min-height: 5px; /* Ensure visible even if 0 */
+  min-height: 5px;
+  /* Ensure visible even if 0 */
 }
 
 .bar-label {
@@ -281,8 +295,15 @@ footer {
 }
 
 @keyframes popIn {
-  from { transform: scale(0.8); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
 /* Responsive */
@@ -291,7 +312,8 @@ footer {
     grid-template-columns: 1fr;
     grid-template-rows: auto 1fr;
     height: auto;
-    padding-bottom: 60px; /* Space for footer */
+    padding-bottom: 60px;
+    /* Space for footer */
   }
 
   .sidebar {
@@ -307,7 +329,7 @@ footer {
     padding: 10px;
     font-size: 0.9rem;
   }
-  
+
   .game-area {
     min-height: 50vh;
   }
